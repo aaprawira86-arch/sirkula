@@ -1,0 +1,6 @@
+{
+  "appId": "id.sirkula.app",
+  "appName": "SIRKULA",
+  "webDir": "www",
+  "android": { "backgroundColor": "#F5F3EE" }
+}
